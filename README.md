@@ -43,4 +43,10 @@ Swift Package Manager, no Xcode project. `make run` builds and opens `dist/Bellh
 run the tests and SwiftLint. `make release` cuts a release (see `scripts/release.sh`). The plan is in
 [docs/PLAN.md](docs/PLAN.md).
 
+## How this repo is worked on
+
+Bellhop is built with AI coding agents (Claude Code and Codex) working alongside me. `CLAUDE.md`, `AGENTS.md`,
+`HANDOFF.md` and `docs/PLAN.md` are their working memory: the plan, decisions, current state and the rules they
+follow. They are kept in the repo on purpose, so every session starts from the same page.
+
 MIT licensed.
