@@ -6,6 +6,8 @@ export CODESIGN_IDENTITY
 
 # Extra flags for bellhop-probe, e.g. make probe ARGS="--delay 5"
 ARGS ?=
+# Each checkout serves the viewer on its own port (docs/agent-workflow.md).
+VIEWER_PORT ?= 8765
 
 build:
 	swift build
@@ -47,9 +49,9 @@ probe:
 
 # Serves the repo on localhost only, for tools/probe-viewer and design/mocks.
 viewer:
-	@echo "Probe viewer: http://localhost:8765/tools/probe-viewer/"
-	@echo "Mocks:        http://localhost:8765/design/mocks/"
-	python3 -m http.server 8765 --bind 127.0.0.1
+	@echo "Probe viewer: http://localhost:$(VIEWER_PORT)/tools/probe-viewer/"
+	@echo "Mocks:        http://localhost:$(VIEWER_PORT)/design/mocks/"
+	python3 -m http.server $(VIEWER_PORT) --bind 127.0.0.1
 
 clean:
 	rm -rf .build dist

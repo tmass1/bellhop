@@ -3,6 +3,7 @@
 Mac menu bar app: search and run any menu bar icon, or any item inside its menu, from the keyboard.
 The full plan, including scope, architecture, risks and milestones, is in `docs/PLAN.md`. Read it before starting a milestone.
 **Read `AGENTS.md` before any deploy or release.** Production goes out only through `make site` and `make release`, with their check run first.
+Codex and Claude work on this project in separate worktrees. Read `docs/agent-workflow.md` before making changes.
 
 ## Current milestone
 

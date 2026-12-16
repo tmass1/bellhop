@@ -3,6 +3,8 @@
 The project guide (stack, commands, coding rules) is `CLAUDE.md`. Read it too. This file holds the rules every agent
 follows, whichever tool it runs in.
 
+Codex and Claude work on this project in separate worktrees. Read `docs/agent-workflow.md` before making changes.
+
 ## Production deploys
 
 Bellhop has two production targets:
